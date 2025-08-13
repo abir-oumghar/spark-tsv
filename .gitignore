@@ -1,11 +1,23 @@
+# Build
 target/
-.vscode/
-.idea/
-*.iml
-.DS_Store
-*.class
+artifacts/
+
+# Données locales
+data/out/
+
+# Spark local
 spark-warehouse/
 metastore_db/
 derby.log
 checkpoints/
+*_SUCCESS
+*.crc
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Logs
 *.log
